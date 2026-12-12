@@ -2,7 +2,11 @@
 
 Biblioteca central de plantillas y procedimientos estándar para los repositorios de DavidGCalles. Un repo nuevo no empieza de cero: hereda los workflows de CI desde aquí (vía reusable workflows) y copia el resto de archivos base con el script de bootstrap.
 
-## Qué contiene
+## Documentación
+
+- **[SOP.md](SOP.md)** — la norma completa: clasificación por atributos, tiers de exigencia, base común cross-repo, capas por lenguaje y tipo, rutinas automatizadas y alta de repos nuevos.
+
+## Qué contiene (pendiente de poblar)
 
 - **Reusable workflows** en `.github/workflows/`: CI por lenguaje (Python, Rust, Node), validación de Docker compose y rutinas de higiene (limpieza de branches, stale bot). Se consumen con `uses:` y se actualizan solos en todos los repos.
 - **Plantillas de archivos**: LICENSE, .gitignore por lenguaje, templates de issue y PR, README base.
@@ -32,10 +36,6 @@ Al actualizar el workflow central, todos los repos que lo usan lo heredan en su 
 ```
 
 Copia LICENSE, .gitignore, templates de issue/PR, crea los labels y activa la branch protection en `main`.
-
-## El SOP completo
-
-La norma que gobierna todo esto (clasificación por atributos, tiers de exigencia, base común cross-repo) vive documentada en el Knowledge de Vibe, no en este repo. Este repo es la implementación práctica.
 
 ## Licencia
 
