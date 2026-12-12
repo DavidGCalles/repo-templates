@@ -1,0 +1,39 @@
+# --- Comunes (siempre presentes, cualquier lenguaje) ---
+.env
+.env.local
+.env.*.local
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+
+# Distribución / build
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+
+# Tests y calidad
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Entornos y secretos
+.env
+.envrc
+*.pem
+*.key
