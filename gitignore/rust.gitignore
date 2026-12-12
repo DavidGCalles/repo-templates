@@ -1,0 +1,22 @@
+# --- Comunes (siempre presentes, cualquier lenguaje) ---
+.env
+.env.local
+.env.*.local
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# --- Rust ---
+/target/
+**/*.rs.bk
+Cargo.lock
+
+# Debug builds
+*.pdb
+
+# Coverage / profiling
+*.profraw
+*.profdata
+llvm-profdata-merge
