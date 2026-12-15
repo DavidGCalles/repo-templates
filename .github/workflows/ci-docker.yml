@@ -1,0 +1,24 @@
+name: 'CI Docker (reusable)'
+
+on:
+  workflow_call:
+    inputs:
+      compose-file:
+        description: 'Ruta al archivo compose'
+        type: string
+        default: 'docker-compose.yml'
+
+jobs:
+  validate:
+    name: Validar sintaxis del compose
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker compose -f ${{ inputs.compose-file }} config --quiet && echo 'compose OK'
+
+  build:
+    name: Build de imágenes
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker compose -f ${{ inputs.compose-file }} build
