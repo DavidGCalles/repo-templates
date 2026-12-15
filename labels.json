@@ -1,0 +1,49 @@
+{
+  "labels": [
+    {
+      "name": "bug",
+      "color": "d73a4a",
+      "description": "Algo no funciona como debería"
+    },
+    {
+      "name": "feature",
+      "color": "0e8a16",
+      "description": "Nueva funcionalidad o mejora"
+    },
+    {
+      "name": "infra",
+      "color": "1d76db",
+      "description": "Infraestructura, Docker, CI/CD, despliegue"
+    },
+    {
+      "name": "tech-debt",
+      "color": "fbca04",
+      "description": "Deuda técnica, refactor, limpieza"
+    },
+    {
+      "name": "docs",
+      "color": "c5def5",
+      "description": "Documentación"
+    },
+    {
+      "name": "exploration",
+      "color": "5319e7",
+      "description": "Exploración, spike, investigación"
+    },
+    {
+      "name": "blocked",
+      "color": "000000",
+      "description": "Bloqueado por dependencia externa"
+    },
+    {
+      "name": "parked",
+      "color": "a2996e",
+      "description": "Aparcado temporalmente"
+    },
+    {
+      "name": "stale",
+      "color": "ededed",
+      "description": "Sin actividad reciente (automático)"
+    }
+  ]
+}
