@@ -1,30 +1,39 @@
 ---
 name: ADR (Architecture Decision Record)
-about: Registro de una decisión arquitectónica
+about: Registro de una decisión arquitectónica (esquema MADR reducido)
 labels: feature
 ---
 
-## ADR-XXX: Título de la decisión
+# ADR-XXX: Título de la decisión
 
-**Estado**: Proposed / Accepted / Deprecated / Superseded
+## Status
 
-## Contexto
+Proposed / Accepted / Deprecated / Superseded by ADR-YYY
 
-Qué problema o necesidad motiva esta decisión.
+## Context
 
-## Decisión
+Qué problema o necesidad motiva esta decisión. Haz explícito el alcance (componentes, conectores afectados).
 
-Qué se decide y por qué.
+## Decision Drivers (opcional)
 
-## Alternativas consideradas
+- Driver 1 (ej: calidad deseada, restricción, fuerza)
+- Driver 2
 
-| Opción | Pros | Contras |
-|---|---|---|
-| ... | ... | ... |
+## Considered Options
 
-## Consecuencias
+- Opción 1
+- Opción 2
 
-Qué cambia para bien y para mal con esta decisión.
+## Decision Outcome
+
+Elegimos la opción X porque ...
+
+Rechazamos la opción Y porque ...
+
+## Consequences
+
+- **Positive:** ...
+- **Negative:** ...
 
 ## Fuera de alcance
 
